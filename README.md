@@ -2,9 +2,8 @@
 
 Comment threads for [serial-studio.com](https://serial-studio.com).
 
-This repo contains no code — it exists only as a backing store for
-[giscus](https://giscus.app), which uses GitHub Discussions as a free,
-ad-free, tracker-free comment system.
+This repo contains no code. It exists only as a backing store for [giscus](https://giscus.app), 
+which uses GitHub Discussions as a free, ad-free, tracker-free comment system.
 
 ## How it works
 
